@@ -19,7 +19,7 @@
  * 형식 확인:  node scripts/validate-data.mjs
  */
 window.RECRUIT_META = {
-  updated: "2026-11-07",
+  updated: "2026-12-03",
   note: "2021~2026년 로봇·대기업 공채"
 };
 
@@ -161,6 +161,8 @@ window.RECRUITS = [
   { id: "mobis-robotics-2026-10", company: "현대모비스", title: "[로보틱스사업실] 26년 10월 연구직 경력채용 (로보틱스 전장기구설계)", group: "robot", mech: true, exp: true, edu: "master", start: "2026-10-22", end: "2026-11-03", jobs: "휴머노이드 액추에이터·그리퍼·제어기 전장/기구 설계·양산 (의왕연구소, 경력 5년 이상·석사 3년 이상)", url: "https://careers.mobis.com/jobs-view?seq=4213", source: "https://careers.mobis.com/jobs-view?seq=4213" },
   { id: "rotem-2026-10", company: "현대로템", title: "10월 수시채용 신입", group: "big", mech: true, exp: false, edu: "bachelor", start: "2026-10-26", end: "2026-11-08", jobs: "기계설계·유무인체계 통합관제 SW 개발·국내사업 프로젝트 관리", url: "https://linkareer.com/activity/359789", source: "https://linkareer.com/activity/359789" },
   { id: "mobis-pr-2026-10", company: "현대모비스", title: "[기획담당] 언론홍보 신입 (관리직)", group: "big", mech: false, exp: false, edu: "bachelor", start: "2026-10-30", end: "2026-11-09", jobs: "언론홍보 (역삼 본사)", url: "https://careers.mobis.com/index", source: "https://careers.mobis.com/index" },
+  { id: "samsung-ds-5-2026-11", company: "삼성전자", title: "[DS부문] 2026 하반기 5급 설비/인프라엔지니어직 채용", group: "big", mech: true, exp: false, edu: "high", start: "2026-11-10", end: "2026-11-17", jobs: "반도체 설비엔지니어·인프라엔지니어(ERT·Facility·Gas/Chemical)", url: "https://linkareer.com/activity/363347", source: "https://linkareer.com/activity/363347" },
+  { id: "hyundai-se-intern-2026-11", company: "현대자동차", title: "2027 서비스엔지니어 채용전환형 인턴십", group: "big", mech: false, exp: false, edu: "bachelor", start: "2026-11-11", end: "2026-11-30", jobs: "하이테크 진단/정비 (전국 하이테크센터, 3주 인턴 후 전환 평가)", url: "https://talent.hyundai.com", source: "https://www.syu.ac.kr/sec9" },
 ];
 
 /* 정기 공채 없이 수시로 뽑는 곳 — 채용 페이지 바로가기 */
